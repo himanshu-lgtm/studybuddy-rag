@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-openai
+pinecone-client
+langchain-pinecone
+pypdf
+python-dotenv

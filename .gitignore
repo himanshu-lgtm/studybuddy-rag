@@ -1,0 +1,5 @@
+.env
+venv/
+data/
+.vscode/
+test_pinecone.py
