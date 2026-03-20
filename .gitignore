@@ -3,3 +3,4 @@ venv/
 data/
 .vscode/
 test_pinecone.py
+__pycache__/
